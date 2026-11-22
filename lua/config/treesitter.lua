@@ -1,5 +1,5 @@
 local langs = { "c", "cpp", "lua", "python", "rust", "asm", "make", "cmake",
- "linkerscript", "tsx", "jsdoc", "html", "css", "scss", "json", "graphql", 
+ "glsl", "linkerscript", "tsx", "jsdoc", "html", "css", "scss", "json", "graphql", 
  "javascript", "typescript", "systemverilog", "vhdl", "bash","tcl", "perl", 
  "toml", "xml", "yaml", "ini", "sql", "dockerfile", "markdown", "markdown_inline",
  "vim", "vimdoc", "query", "luadoc", "regex", "diff", "git_config", "gitcommit",
