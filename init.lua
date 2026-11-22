@@ -76,6 +76,8 @@ vim.keymap.set("t", "<Esc><Esc>", [[<C-\><C-n>]])
 vim.keymap.set("n", "<leader>i", function()
   vim.cmd("edit input.txt")
 end)
+vim.keymap.set("n", "<leader>n", "<cmd>bnext<CR>", { silent = true, desc = "Next buffer" })
+vim.keymap.set("n", "<leader>p", "<cmd>bprevious<CR>", { silent = true, desc = "Previous buffer" })
 
 vim.keymap.set("n", "<leader>r", function()
   vim.cmd("write")
